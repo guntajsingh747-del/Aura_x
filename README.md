@@ -63,7 +63,7 @@ We may update this Privacy Policy when necessary. Any changes will be published 
 If you have questions, concerns, or requests regarding this Privacy Policy, contact our support team:
 
 Bot Name: Aura X Bot
-Support Server: [Your Discord Support Server Link]
-Developer: [Your Name or Team]
+Support Server:[https://discord.gg/CR8HBtYQT]
+Developer: [NO LIMIT DEVS]
 
 By using Aura X Bot, you agree to this Privacy Policy.
